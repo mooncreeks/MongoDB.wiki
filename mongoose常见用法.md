@@ -653,3 +653,5 @@ articleSchema.post('find',function(docs){
 })
 docs[1].date 的值还是不变
 不过可以使用虚拟属性,进行操作.
+
+from：https://www.cnblogs.com/chris-oil/p/9142795.html
